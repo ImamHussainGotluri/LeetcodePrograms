@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0008-string-to-integer-atoi) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0079-word-search) |
@@ -915,6 +916,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0020-valid-parentheses) |
 | [0085-maximal-rectangle](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0402-remove-k-digits) |
@@ -1060,6 +1062,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0022-generate-parentheses) |
 ## Brute-Force Search
 |  |
