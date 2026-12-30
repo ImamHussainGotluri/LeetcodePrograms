@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0208-implement-trie-prefix-tree) |
 | [0229-majority-element-ii](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0349-intersection-of-two-arrays) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0242-valid-anagram](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0344-reverse-string) |
@@ -669,6 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0349-intersection-of-two-arrays) |
 | [0389-find-the-difference](https://github.com/ImamHussainGotluri/LeetcodePrograms/tree/master/0389-find-the-difference) |
